@@ -1,0 +1,2 @@
+This file contains unstructured text and no Markdown headings.
+The original text must remain browsable.

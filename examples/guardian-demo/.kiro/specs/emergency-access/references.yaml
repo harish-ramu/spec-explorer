@@ -1,0 +1,5 @@
+# Additional text intentionally presented without semantic YAML parsing in the MVP.
+sampleApi:
+  path: /sample/requests
+  methods:
+    - POST
